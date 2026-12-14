@@ -17,7 +17,7 @@ and [Gallery page](https://extensions.penguinmod.com/) to confirm.
 - If your extension uses external content such as JS libraries or CSS stylesheets, you must include them inside the extension code itself.
     - You **CANNOT** fetch/import content from URLs that is a core part of your extension as it'll make the extension unusable offline, or in offline packaged projects.
     - This does not apply to content that obviously requires internet, like an extension that allows projects to use a public API.
-- Your extension **CANNOT** be made entirely with AI or assistive tools such as TurboBuilder. You must understand the raw code your extension is running.
+- Your extension **CANNOT** be made entirely with AI. You must understand the raw code your extension is running.
 - Your extension **CANNOT** rely on the use of any generative AI. This is mainly for extensions that respond to messages from AI like ChatGPT. Any extensions added before this rule are an exception.
 - Your extension **CANNOT** reference or use any content from a website not suitable for ages 13+
 - Your extension **CANNOT** contain content not suitable for ages 10+ (including extension icon and extension code)
