@@ -22,11 +22,14 @@ and [Gallery page](https://extensions.penguinmod.com/) to confirm.
 - Your extension **CANNOT** reference or use any content from a website not suitable for ages 13+
 - Your extension **CANNOT** contain content not suitable for ages 10+ (including extension icon and extension code)
 - Your extension **CANNOT** contain discriminatory content or content that is against a certain group or minority
+- Your Extension can be creatd by assistive tools like TurboBuilder. But these tools are **NOT ALLOWED.**
+- GaiaBuilder because once you **make a block,** it becomes **broken**
 
 # Step-by-step guide
 
 ### Step 1.
-Create your extension. You can find a lot of details [here](https://docs.turbowarp.org/development/extensions/introduction).
+Create your extension. You can find a lot of details [here](https://blocksprogramming.github.io/BlocksProgramming-ExtensionGallery/docs/
+extensions).
 
 ### Step 2.
 Create info for your extension, like a description and a banner / thumbnail.
