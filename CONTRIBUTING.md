@@ -28,7 +28,7 @@ and [Gallery page](https://extensions.penguinmod.com/) to confirm.
 # Step-by-step guide
 
 ### Step 1.
-Create your extension. You can find a lot of details [here](https://blocksprogramming.github.io/BlocksProgramming-ExtensionGallery/docs).
+Create your extension. You can find a lot of details [here](https://github.com/blocksprogramming/BlocksProgramming-ExtensionsGallery/blob/main/INFO.md)).
 
 ### Step 2.
 Create info for your extension, like a description and a banner / thumbnail.
