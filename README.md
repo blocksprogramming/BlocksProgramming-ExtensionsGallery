@@ -11,4 +11,4 @@ See [the licensing file for extension code](/static/extensions/LICENSING.md).
 Extension thumbnails and documentation are under the MIT license.
 
 ## Submitting an extension
-See [EXTENSIONMAKER.md](/EXTENSIONMAKER.md) for information on submitting your own extension.
+See [CONTRIBUTING.md](/CONTRIBUTING.md) for information on submitting your own extension.
