@@ -23,7 +23,7 @@ and [Gallery page](https://extensions.penguinmod.com/) to confirm.
 - Your extension **CANNOT** contain content not suitable for ages 10+ (including extension icon and extension code)
 - Your extension **CANNOT** contain discriminatory content or content that is against a certain group or minority
 - Your Extension can be creatd by assistive tools like TurboBuilder. But these tools are **NOT ALLOWED.**
-- GaiaBuilder because once you **make a block,** it becomes **broken**
+- GaiaBuilder because once you **make a block,** it becomes **broken.**
 
 # Step-by-step guide
 
